@@ -13,4 +13,5 @@ Sistema completo para gerenciamento de ordens de serviço, desenvolvido em Pytho
 - Python 3.x
 - CustomTkinter (Interface)
 - SQLite3 (Banco de Dados)
-- CSV Module (Exportação)
+
+- CSV Module (Exportação)<img width="1063" height="914" alt="interface" src="https://github.com/user-attachments/assets/a2a89e90-b694-4fa4-998f-23212c4b91fe" />
